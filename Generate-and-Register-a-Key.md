@@ -55,7 +55,7 @@ You should receive status information of your registered key:
 ```
 cosign-id: 0092a8ff
 balance: 0.0
-email: you@gmail.com
+email: your@email.com
 ```
 
 You can top-up your balance by [claiming a voucher](Claim-a-Voucher).
