@@ -20,5 +20,6 @@ cosign
 ```
 
 After installing cosign-CLI, continue to:
-- [Generate and Register a Key](Generate-and-Register-a-Key)
-- [Claim a Voucher](Claim-a-Voucher)
+- [generate and register a key](Generate-and-Register-a-Key)
+- purchase a voucher from the [shop](https://holvi.com/shop/ocolin/)
+- [claim the voucher](Claim-a-Voucher)
