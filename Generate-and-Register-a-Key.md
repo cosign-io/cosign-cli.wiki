@@ -58,4 +58,4 @@ balance: 0.0
 email: you@gmail.com
 ```
 
-You can top-up your balance with vouchers.
+You can top-up your balance by [claiming a voucher](Claim-a-Voucher).
